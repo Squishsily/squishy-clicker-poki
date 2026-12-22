@@ -1,0 +1,1 @@
+var e=void 0,t=void 0;export{t as CanvasRenderer,e as WebGPURenderer};
